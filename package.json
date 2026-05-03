@@ -12,6 +12,6 @@
   "dependencies": {
     "base64-arraybuffer": "^0.2.0",
     "bluebird": "^3.7.1",
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   }
 }
